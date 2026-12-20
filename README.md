@@ -4,11 +4,15 @@ I'm a final-year B.Sc. Computer Science student (2027) at Aurora Degree College,
 
 ## Selected AI/ML projects
 
-- **SmartPYQ: AI document analysis** ([Live demo](https://smartpyq-project.vercel.app/) · [GitHub](https://github.com/sumer52/smartpyq-project)): Extracts structured questions from exam PDFs, classifies topics, matches recurring questions across years, and ranks topics by frequency and marks. Includes optional OCR and an AI study assistant using configurable LLM providers.
-- **Customer Feedback Analyzer:** Built an NLP pipeline for sentiment, complaint type, and priority on 30,000 feedback records. Used grouped train/test splits to prevent data leakage and built a Streamlit demo that flags low-confidence predictions for review.
-- **[CIFAR-10 Image Classifier](https://github.com/sumer52/alfido-deep-learning):** Fine-tuned ResNet18 with PyTorch and built a reproducible training, evaluation, and inference pipeline.
-- **Student Performance Prediction:** Built a Keras classifier, compared it with logistic regression, and exposed predictions through Streamlit and FastAPI.
-- **30-day readmission prediction:** Compared logistic regression, k-nearest neighbors, and decision trees, using stratified splits and ROC-AUC to evaluate the models.
+- **SmartPYQ | Document AI for Exam Prep** ([Live app](https://smartpyq-project.vercel.app/) · [Code](https://github.com/sumer52/smartpyq-project)): Built an Osmania University past-paper platform that extracts questions from PDFs and groups recurring questions with year-by-year evidence. React, FastAPI, and PostgreSQL. AI study answers are unreviewed.
+- **ReleaseMind AI | Deployment Memory** ([Code](https://github.com/sumer52/ReleaseMind-AI) · [Hosted workspace](https://releasemind-ai.vercel.app/)): Team hackathon prototype that uses Hindsight to recall verified deployment fixes and suggest checks for similar changes. The hosted workspace requires operator access.
+
+## ML projects with source code
+
+- **[Customer Feedback Analyzer](https://github.com/sumer52/customer-feedback-analyzer):** Classifies sentiment, complaint category, and priority, with low-confidence predictions flagged for human review.
+- **[Student Performance Prediction](https://github.com/sumer52/student-performance-ann):** Compares model families using reproducible evaluation and serves the selected model through FastAPI and Streamlit.
+- **[CIFAR-10 Image Classifier](https://github.com/sumer52/cifar10-image-classifier):** Fine-tunes ResNet18 using PyTorch and documents training, evaluation, and inference.
+- **[Heart Failure 30-Day Readmission Prediction](https://github.com/sumer52/Heart_Failure_Readmission_Project):** Academic comparison of readmission classifiers. Not validated for clinical use.
 
 ## AI/ML tools and methods
 
