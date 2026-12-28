@@ -1,37 +1,53 @@
-# Sumer | Applied AI & Machine Learning
+# Hi, I'm Sumer 👋
 
-I'm a final-year B.Sc. Computer Science student (2027) at Aurora Degree College, Osmania University. I build Python projects in document AI, NLP, and machine learning. I'm looking for GenAI, AI agent, and AI/ML internships in Hyderabad or remote.
+### Aspiring Applied AI Engineer | Generative AI · Machine Learning · NLP · AI Agents
 
-## Selected AI/ML projects
+I'm a final-year **B.Sc. Mathematics, Statistics and Computer Science** student at Aurora Degree & PG College, affiliated with Osmania University, Hyderabad (expected graduation: 2027).
 
-- **SmartPYQ | Document AI for Exam Prep** ([Live app](https://smartpyq-project.vercel.app/) · [Code](https://github.com/sumer52/smartpyq-project)): Built an Osmania University past-paper platform that extracts questions from PDFs and groups recurring questions with year-by-year evidence. React, FastAPI, and PostgreSQL. AI study answers are unreviewed.
-- **ReleaseMind AI | Deployment Memory** ([Code](https://github.com/sumer52/ReleaseMind-AI) · [Hosted workspace](https://releasemind-ai.vercel.app/)): Team hackathon prototype that uses Hindsight to recall verified deployment fixes and suggest checks for similar changes. The hosted workspace requires operator access.
+I build practical AI applications using Python, FastAPI, machine learning, retrieval and full-stack development. I'm especially interested in making AI systems useful, grounded in evidence and reliable.
 
-## ML projects with source code
+**Open to paid AI/ML internships · Hyderabad or remote India · January 2027**
 
-- **[Customer Feedback Analyzer](https://github.com/sumer52/customer-feedback-analyzer):** Classifies sentiment, complaint category, and priority, with low-confidence predictions flagged for human review.
-- **[Student Performance Prediction](https://github.com/sumer52/student-performance-ann):** Compares model families using reproducible evaluation and serves the selected model through FastAPI and Streamlit.
-- **[CIFAR-10 Image Classifier](https://github.com/sumer52/cifar10-image-classifier):** Fine-tunes ResNet18 using PyTorch and documents training, evaluation, and inference.
-- **[Heart Failure 30-Day Readmission Prediction](https://github.com/sumer52/Heart_Failure_Readmission_Project):** Academic comparison of readmission classifiers. Not validated for clinical use.
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/1sumer/)
 
-## AI/ML tools and methods
+## Featured AI applications
 
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-%23FE4B4B.svg?style=for-the-badge&logo=streamlit&logoColor=white)
+| Project | What I'm building | Explore |
+| --- | --- | --- |
+| **SmartPYQ** — Learn Smarter. Score Better. | AI-assisted exam preparation for Osmania University: document extraction, question similarity, repeated-question analysis and a study assistant. React, FastAPI, PostgreSQL, Gemini. | [Live website](https://smartpyq-project.vercel.app/) · [Source](https://github.com/sumer52/smartpyq-project) |
+| **ShopSmart AI** — Shop Smarter. Choose Better. | Conversational shopping assistant with catalog-grounded product discovery, budget filtering and comparisons. FastAPI, PostgreSQL, Groq, React/Vite. The next-version enhancements are still in development. | [Live website](https://shopsmartai-app.vercel.app/) |
+| **ShipGuard AI** — Ship Smarter. Release Safer. | Team-built AI release-intelligence prototype exploring GitHub change analysis, risk assessment, contextual memory and developer-reviewed fix recommendations. Python, FastAPI, React, Hindsight, Groq. | [Live website](https://shipguard-ai-sumer.vercel.app/) (operator access for analysis) |
+| **OrderVaani AI** — Stop Typing. Start Talking. | Voice-ordering prototype for local businesses, connecting conversational workflows with stock-checked quotes and order confirmation. ElevenLabs, FastAPI, Supabase. Multilingual support is configured; end-to-end speech verification is ongoing. | [Live demo](https://ordervaani-mvp.onrender.com/) |
 
-- **ML and NLP:** scikit-learn, TensorFlow/Keras, PyTorch, Pandas, NumPy, TF-IDF, text classification, grouped cross-validation, and model evaluation
-- **GenAI and automation:** OpenAI API, Gemini API, prompt engineering, RAG, chatbot development, and LLM integrations. Currently learning more about AI agent design.
-- **Supporting tools:** FastAPI, SQL/PostgreSQL, Git, and Streamlit for APIs, data storage, and reproducible demos.
+## Machine learning & research
 
-## GitHub stats
+| Project | Focus |
+| --- | --- |
+| [AI Customer Feedback Analyzer](https://github.com/sumer52/customer-feedback-analyzer) | NLP on 30,000 feedback records: sentiment, complaint classification, priority assessment, label-noise evaluation and human-in-the-loop review. |
+| [Student Performance Prediction](https://github.com/sumer52/student-performance-ann) | Explainable ML on 15,000 records: eight model families compared on identical evaluation splits; logistic regression selected, with reproducible FastAPI and Streamlit inference workflows. Educational prototype. |
+| [Heart Failure 30-Day Readmission Prediction](https://github.com/sumer52/Heart_Failure_Readmission_Project) | Research-only predictive analytics on a 12,000-record dataset, with conservative feature selection, model comparison and explainability. Not for clinical decisions. |
+| [CIFAR-10 Image Classifier](https://github.com/sumer52/cifar10-image-classifier) | PyTorch transfer learning with ResNet18, documented training, evaluation and inference. |
 
-![GitHub activity stats](https://github-readme-stats.shion.dev/api?username=sumer52&theme=github_dark&hide_border=false&include_all_commits=false&count_private=false)
+## Technical toolkit
 
-![GitHub contribution streak](https://streak-stats.demolab.com/?user=sumer52&theme=github_dark&hide_border=false)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB) ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
 
-![Top languages across public repositories](https://github-readme-stats.shion.dev/api/top-langs/?username=sumer52&theme=github_dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+- **AI & ML:** NLP, text classification, predictive modelling, deep learning, transfer learning, model evaluation and explainability.
+- **Applied GenAI:** LLM API integration, retrieval-augmented generation, conversational AI, agent workflows, prompt engineering and grounded recommendations.
+- **Engineering:** Python, FastAPI, REST APIs, PostgreSQL, React, Git/GitHub, testing, Streamlit, Vercel and Render.
 
-## Connect
+## My approach
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/1sumer/)
+- Build around real user problems and available data.
+- Test models and AI workflows against reproducible evidence.
+- Be transparent about limitations, unfinished integrations and deployment readiness.
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## GitHub activity
+
+![GitHub activity stats](https://github-readme-stats.shion.dev/api?username=sumer52&theme=github_dark&hide_border=true&include_all_commits=false&count_private=false)
+
+![GitHub contribution streak](https://streak-stats.demolab.com/?user=sumer52&theme=github_dark&hide_border=true)
+
+![Top languages across public repositories](https://github-readme-stats.shion.dev/api/top-langs/?username=sumer52&theme=github_dark&hide_border=true&include_all_commits=false&count_private=false&layout=compact)
+
+<!-- Proudly created with GPRM (https://gprm.itsvg.in) -->
