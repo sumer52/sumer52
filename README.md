@@ -10,6 +10,8 @@ I build practical AI applications using Python, FastAPI, machine learning, retri
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/1sumer/)
 
+**[Developer Portfolio — Sumer AI Engineering Lab](https://sumer-ai-engineering-lab.vercel.app/)** · project case studies, live demonstrations and implementation evidence.
+
 ## Featured AI applications
 
 | Project | What I'm building | Explore |
