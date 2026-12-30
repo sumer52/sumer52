@@ -4,7 +4,7 @@
 
 Final-year B.Sc. Mathematics, Statistics and Computer Science student at Aurora Degree & PG College (Osmania University), Hyderabad · Expected graduation: 2027.
 
-I build and evaluate applied AI systems: conversational assistants, retrieval workflows, human-verified agents, machine-learning pipelines and web applications. I care about reproducible evidence, clear limitations and practical user experience.
+I build and evaluate applied AI systems: conversational assistants, retrieval workflows, human-verified agents, machine-learning pipelines and responsive web applications. I focus on catalog-grounded recommendations, reliable API integration, model evaluation and honest reporting of limitations.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-AI%20Engineering%20Lab-111827?style=for-the-badge)](https://sumer-ai-engineering-lab.vercel.app/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/1sumer/)
 
@@ -12,24 +12,33 @@ I build and evaluate applied AI systems: conversational assistants, retrieval wo
 
 ## Featured applications
 
+Start with my [developer portfolio](https://sumer-ai-engineering-lab.vercel.app/) for project case studies and live demos. Each project is labelled according to its actual stage.
+
 | Project | Engineering focus | Explore |
 | --- | --- | --- |
 | **ShopSmart AI** | Catalog-grounded multilingual shopping assistant: conversation context, filtering, retrieval and comparison. V4.8 is staging only; historical catalog prices are not live offers. | [Case study](https://sumer-ai-engineering-lab.vercel.app/projects/shopsmart/) · [App](https://shopsmartai-app.vercel.app/) |
 | **SmartPYQ** | AI-assisted exam preparation for Osmania University: question-paper processing, similarity and repeated-question analysis, study support. | [Case study](https://sumer-ai-engineering-lab.vercel.app/projects/smartpyq/) · [App](https://smartpyq-project.vercel.app/) · [Source](https://github.com/sumer52/smartpyq-project) |
 | **ShipGuard AI** | Team-built advisory release-intelligence prototype: GitHub change analysis, contextual memory, risk assessment and verified developer feedback. Operator access is required for analysis. | [Case study](https://sumer-ai-engineering-lab.vercel.app/projects/shipguard/) · [App](https://shipguard-ai-sumer.vercel.app/) |
-| **FixMemory AI** | Incident-response prototype with memory evidence, failed-fix guardrails and human-verified learning. | [Case study](https://sumer-ai-engineering-lab.vercel.app/projects/fixmemory/) · [Source](https://github.com/sumer52/fixmemory-ai) |
 | **OrderVaani AI** | Voice-ordering prototype with conversational tool calls, stock checks and order confirmation. Multilingual integration is configured; full speech verification remains ongoing. | [Case study](https://sumer-ai-engineering-lab.vercel.app/projects/ordervaani/) · [Demo](https://ordervaani-mvp.onrender.com/) |
-| **ChopDay** | Hyderabad-first chopped-vegetable startup MVP: customer storefront and operational workflows. Business model validation is ongoing. | [Case study](https://sumer-ai-engineering-lab.vercel.app/projects/chopday/) |
+| **ChopDay** | Hyderabad-first chopped-vegetable startup MVP: customer storefront and operational workflows. Business model validation is ongoing. | [Case study](https://sumer-ai-engineering-lab.vercel.app/projects/chopday/) · [MVP](https://chopday.vercel.app/) |
 
 ## Machine learning & research
 
 | Project | Methods and evidence | Explore |
 | --- | --- | --- |
-| **Customer Feedback Analyzer** | NLP, sentiment and complaint classification, grouped evaluation, label-noise analysis, human review and API workflows. | [Source](https://github.com/sumer52/customer-feedback-analyzer) · [Case study](https://sumer-ai-engineering-lab.vercel.app/projects/feedback/) |
-| **Student Performance Prediction** | Explainable classification, comparison of eight model families, isolated evaluation and FastAPI/Streamlit inference; logistic regression selected in the documented release. Educational only. | [Source](https://github.com/sumer52/student-performance-ann) · [Case study](https://sumer-ai-engineering-lab.vercel.app/projects/student/) |
-| **Heart Failure Readmission Prediction** | Predictive modelling, conservative feature selection, calibration, explainability and reproducibility. Research only, never for clinical decisions. | [Source](https://github.com/sumer52/Heart_Failure_Readmission_Project) · [Case study](https://sumer-ai-engineering-lab.vercel.app/projects/heart/) |
+| **Customer Feedback Analyzer** | NLP, sentiment and complaint classification, grouped evaluation, label-noise analysis, human review and API workflows. | [Source](https://github.com/sumer52/customer-feedback-analyzer) · [Case study](https://sumer-ai-engineering-lab.vercel.app/projects/feedback/) · [Dashboard](https://customer-feedback-analyzergit-ehxftfxrzsa8zzntez6thx.streamlit.app/) |
+| **Student Performance Prediction** | Explainable classification, comparison of eight model families, isolated evaluation and FastAPI/Streamlit inference; logistic regression selected in the documented release. Educational only. | [Source](https://github.com/sumer52/student-performance-ann) · [Case study](https://sumer-ai-engineering-lab.vercel.app/projects/student/) · [Dashboard](https://drtpig7dufpitj8wgqutq9.streamlit.app/) |
+| **Heart Failure Readmission Prediction** | Predictive modelling, conservative feature selection, calibration, explainability and reproducibility. Research only, never for clinical decisions. | [Source](https://github.com/sumer52/Heart_Failure_Readmission_Project) · [Case study](https://sumer-ai-engineering-lab.vercel.app/projects/heart/) · [Research dashboard](https://appapppy-h9epgqwgkhczxgz4ckrujk.streamlit.app/) |
+
+## Additional experiments
+
+| Project | Methods and evidence | Explore |
+| --- | --- | --- |
+| **FixMemory AI** | Incident-response prototype with memory evidence, failed-fix guardrails and human-verified learning. | [Case study](https://sumer-ai-engineering-lab.vercel.app/projects/fixmemory/) · [Source](https://github.com/sumer52/fixmemory-ai) |
 | **CIFAR-10 Image Classifier** | PyTorch and ResNet18 transfer learning, train/validation/test separation, documented evaluation and inference. | [Source](https://github.com/sumer52/cifar10-image-classifier) · [Case study](https://sumer-ai-engineering-lab.vercel.app/projects/cifar10/) |
 | **Customer Review Sentiment Analysis** | Earlier archived NLP baseline. | [Case study](https://sumer-ai-engineering-lab.vercel.app/projects/sentiment/) |
+
+The Streamlit dashboard links are demo entry points; hosting availability and inference may vary. Research dashboards are educational, not decision-making tools.
 
 ## Technical toolkit
 
@@ -37,10 +46,10 @@ I build and evaluate applied AI systems: conversational assistants, retrieval wo
 
 | Area | Project-based experience |
 | --- | --- |
-| **Applied AI** | LLM integration, retrieval-augmented generation, conversational AI, prompt engineering, agent/tool workflows, grounding, guardrails and contextual memory |
+| **Applied AI** | Chatbot development, conversational AI, LLM engineering and integration, retrieval-augmented generation, prompt engineering, agent/tool workflows, grounding, guardrails and contextual memory |
 | **Machine learning** | Supervised classification, predictive modelling, feature engineering, transfer learning, evaluation, calibration and model explainability |
 | **Data science & NLP** | Python, NumPy, pandas, statistics, text preprocessing, text classification, sentiment analysis, exploratory analysis and visualization |
-| **Engineering** | Python, JavaScript, SQL, HTML/CSS, FastAPI, REST APIs, webhooks, React, Vite, Tailwind CSS, Streamlit, PostgreSQL, Git/GitHub, testing and CI |
+| **Engineering** | Python, JavaScript, TypeScript, SQL, HTML/CSS, FastAPI, REST APIs, webhooks, React, Vite, Tailwind CSS, Streamlit, PostgreSQL, Git/GitHub, testing and CI |
 | **Platforms** | Neon, Supabase, Groq, Gemini, Hindsight, ElevenLabs, Render and Vercel; project-specific provider integrations |
 
 ## What to expect from my repositories
