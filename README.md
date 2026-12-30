@@ -53,3 +53,23 @@ I build practical AI applications using Python, FastAPI, machine learning, retri
 ![Top languages across public repositories](https://github-readme-stats.shion.dev/api/top-langs/?username=sumer52&theme=github_dark&hide_border=true&include_all_commits=false&count_private=false&layout=compact)
 
 <!-- Proudly created with GPRM (https://gprm.itsvg.in) -->
+
+## Portfolio project index
+
+[AI Engineering Lab](https://sumer-ai-engineering-lab.vercel.app/) — case studies, technical skills and project status.
+
+| Project | Case study |
+| --- | --- |
+| ChopDay | [Case study](https://sumer-ai-engineering-lab.vercel.app/projects/chopday/) |
+| CIFAR-10 Image Classifier | [Case study](https://sumer-ai-engineering-lab.vercel.app/projects/cifar10/) |
+| AI Customer Feedback Analyzer | [Case study](https://sumer-ai-engineering-lab.vercel.app/projects/feedback/) |
+| FixMemory AI | [Case study](https://sumer-ai-engineering-lab.vercel.app/projects/fixmemory/) |
+| Heart Failure Readmission Prediction | [Case study](https://sumer-ai-engineering-lab.vercel.app/projects/heart/) |
+| OrderVaani AI | [Case study](https://sumer-ai-engineering-lab.vercel.app/projects/ordervaani/) |
+| ShipGuard AI | [Case study](https://sumer-ai-engineering-lab.vercel.app/projects/shipguard/) |
+| ShopSmart AI | [Case study](https://sumer-ai-engineering-lab.vercel.app/projects/shopsmart/) |
+| SmartPYQ | [Case study](https://sumer-ai-engineering-lab.vercel.app/projects/smartpyq/) |
+| Student Performance Prediction | [Case study](https://sumer-ai-engineering-lab.vercel.app/projects/student/) |
+| Customer Review Sentiment Analysis (archived NLP baseline) | [Case study](https://sumer-ai-engineering-lab.vercel.app/projects/sentiment/) |
+
+ChopDay is at MVP development and business model validation, not a verified commercial service. ShopSmart V4.8 is a staging release; research projects remain educational.
